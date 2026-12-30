@@ -38,4 +38,4 @@ poetry run pipy-fetch <package-name>
 
 ## Bug Reporting
 
-If you encounter any issues or bugs while using `pipy-fetch`, please report them on the [GitHub Issues](https://github.com/dfoliveira/pipy-fetch/issues) page.
+If you encounter any issues or bugs while using `pipy-fetch`, please report them on the [GitHub Issues](https://github.com/davissondeoliveira/pipy-fetch/issues) page.
