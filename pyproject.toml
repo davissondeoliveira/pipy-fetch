@@ -1,0 +1,22 @@
+[project]
+name = "pipy-fetch"
+version = "0.1.0"
+description = "Fetching package metadata from PyPI"
+authors = [
+    {name = "davisson.f.deoliveira.mil",email = "davisson.f.deoliveira.mil@army.mil"}
+]
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+    "requests (>=2.34.2,<3.0.0)"
+]
+
+[tool.poetry.scripts]
+pipy-fetch = "pipy_fetch.main:main"
+
+[tool.poetry]
+packages = [{include = "pipy_fetch", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
